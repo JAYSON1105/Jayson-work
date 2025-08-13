@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* Custom styling */
+        .card-header {
+            background-color: #007bff;
+            color: white;
+            font-size: 1.25rem;
+        }
+
+        .btn-custom {
+            background-color: #28a745;
+            color: white;
+        }
+
+        .btn-custom:hover {
+            background-color: #218838;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .table th, .table td {
+            vertical-align: middle;
+            text-align: center;
+        }
+
+        .table-responsive {
+            margin-top: 20px;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+
+        .product-card-header {
+            background-color: #f8f9fa;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .product-actions button {
+            width: 100px;
+        }
+
+        .modal-body input {
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-5">
+        <!-- Main Card Container -->
+        <div class="card">
+            <div class="card-header text-center">
+                INVENTORY SYSTEM
+            </div>
+
+            <div class="card-body">
+                <!-- Search and Add Product Button -->
+                <div class="row mb-3">
+                    <div class="col-md-8">
+                        <input type="text" id="search" class="form-control" placeholder="Search by ID or Name">
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <button class="btn btn-custom w-50" data-bs-toggle="modal" data-bs-target="#addModal">Add Product</button>
+                    </div>
+                </div>
+
+                <!-- Product Cards Layout -->
+                <div class="row">
+                    <!-- Sample Product Cards (replace with dynamic content) -->
+                    <div class="col-md-4">
+                        <div class="card product-card">
+                            <div class="card-header product-card-header">
+                                Product Name
+                            </div>
+                            <div class="card-body text-center">
+                                <p>Product ID: 1</p>
+                                <p>name:jay</p>
+                                <p>Quantity: 10</p>
+                                <p>Price: $100</p>
+                                <div class="product-actions">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More product cards can be dynamically inserted here -->
+                </div>
+
+                <div class="row">
+                    <!-- Sample Product Cards (replace with dynamic content) -->
+                    <div class="col-md-4">
+                        <div class="card product-card">
+                            <div class="card-header product-card-header">
+                                Product Name
+                            </div>
+                            <div class="card-body text-center">
+                                <p>Product ID: 2</p>
+                                <p>name:jay</p>
+                                <p>Quantity: 10</p>
+                                <p>Price: $100</p>
+                                <div class="product-actions">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More product cards can be dynamically inserted here -->
+                </div>
+                <div class="row">
+                    <!-- Sample Product Cards (replace with dynamic content) -->
+                    <div class="col-md-4">
+                        <div class="card product-card">
+                            <div class="card-header product-card-header">
+                                Product Name
+                            </div>
+                            <div class="card-body text-center">
+                                <p>Product ID: 3</p>
+                                <p>name:jay</p>
+                                <p>Quantity: 10</p>
+                                <p>Price: $100</p>
+                                <div class="product-actions">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More product cards can be dynamically inserted here -->
+                </div>
+                <div class="row">
+                    <!-- Sample Product Cards (replace with dynamic content) -->
+                    <div class="col-md-4">
+                        <div class="card product-card">
+                            <div class="card-header product-card-header">
+                                Product Name
+                            </div>
+                            <div class="card-body text-center">
+                                <p>Product ID: 4</p>
+                                <p>name:jay</p>
+                                <p>Quantity: 10</p>
+                                <p>Price: $100</p>
+                                <div class="product-actions">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More product cards can be dynamically inserted here -->
+                </div>
+                <div class="row">
+                    <!-- Sample Product Cards (replace with dynamic content) -->
+                    <div class="col-md-4">
+                        <div class="card product-card">
+                            <div class="card-header product-card-header">
+                                Product Name
+                            </div>
+                            <div class="card-body text-center">
+                                <p>Product ID: 5</p>
+                                <p>name:jay</p>
+                                <p>Quantity: 10</p>
+                                <p>Price: $100</p>
+                                <div class="product-actions">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More product cards can be dynamically inserted here -->
+                </div>
+                <div class="row">
+                    <!-- Sample Product Cards (replace with dynamic content) -->
+                    <div class="col-md-4">
+                        <div class="card product-card">
+                            <div class="card-header product-card-header">
+                                Product Name
+                            </div>
+                            <div class="card-body text-center">
+                                <p>Product ID: 6</p>
+                                <p>name:jay</p>
+                                <p>Quantity: 10</p>
+                                <p>Price: $100</p>
+                                <div class="product-actions">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More product cards can be dynamically inserted here -->
+                </div>
+                <div class="row">
+                    <!-- Sample Product Cards (replace with dynamic content) -->
+                    <div class="col-md-4">
+                        <div class="card product-card">
+                            <div class="card-header product-card-header">
+                                Product Name
+                            </div>
+                            <div class="card-body text-center">
+                                <p>Product ID: 1</p>
+                                <p>name:jay</p>
+                                <p>Quantity: 10</p>
+                                <p>Price: $100</p>
+                                <div class="product-actions">
+                                    <button class="btn btn-warning btn-sm">Edit</button>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- More product cards can be dynamically inserted here -->
+                </div>
+
+
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Adding Product -->
+    <div class="modal fade" id="addModal" tabindex="-1" aria-labelledby="addModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="addModalLabel">Add New Product</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="productId" class="form-label">Product ID</label>
+                            <input type="text" class="form-control" id="productId" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="productName" class="form-label">Name</label>
+                            <input type="text" class="form-control" id="productName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="quantity" class="form-label">Quantity</label>
+                            <input type="number" class="form-control" id="quantity" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="price" class="form-label">Price</label>
+                            <input type="number" class="form-control" id="price" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Add Product</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Search Functionality: Filters through the product cards
+        function searchProducts() {
+            const searchQuery = document.getElementById("search").value.toLowerCase();
+            const productCards = document.querySelectorAll(".product-card");
+
+            productCards.forEach(card => {
+                const name = card.querySelector(".card-header").textContent.toLowerCase();
+                const id = card.querySelector(".card-body p").textContent.toLowerCase();
+
+                if (name.includes(searchQuery) || id.includes(searchQuery)) {
+                    card.style.display = "";
+                } else {
+                    card.style.display = "none";
+                }
+            });
+        }
+        document.getElementById("search").addEventListener("keyup", searchProducts);
+    </script>
+</body>
+</html>

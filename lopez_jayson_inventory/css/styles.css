@@ -1,0 +1,18 @@
+body {
+    font-family: Arial,sans-serif;
+    margin: 20px;
+
+}
+container {
+    max-width: 600px;
+    margin: auto;
+}
+actions button{
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+
+}
+#output{
+    margin-top: 20px;
+}
